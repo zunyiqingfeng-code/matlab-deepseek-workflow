@@ -1,5 +1,11 @@
 # 跑通 ≠ 跑对:用 DeepSeek 类模型做 MATLAB / Simulink 仿真
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+Running ≠ correct: a practical workflow for driving DeepSeek-class LLMs to produce
+verifiable MATLAB / Simulink simulations — focused on numerical verification and
+human root-cause judgment, not just getting code that runs.
+
 有一次我把一套裂缝扩展的 DDM 求解器从 Python 移植到 MATLAB,让模型照着参考实现写。
 代码很顺地跑通了,也出了裂缝张开的结果,乍看没什么问题。可我一查全局影响系数矩阵的条件数,
 RCOND 到了 1.9e-39——矩阵基本是奇异的,那个"看着对"的结果数值上根本是垃圾。
