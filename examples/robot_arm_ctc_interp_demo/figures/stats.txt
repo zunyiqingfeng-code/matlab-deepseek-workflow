@@ -1,0 +1,5 @@
+Joint 3 torque peak, linear: 11.3578 Nm
+Joint 3 torque peak, spline: 2.0878 Nm
+Peak ratio, linear/spline: 5.44
+Joint 3 position RMSE, linear: 0.001260 rad
+Joint 3 position RMSE, spline: 0.001277 rad

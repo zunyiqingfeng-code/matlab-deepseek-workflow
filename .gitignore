@@ -25,3 +25,11 @@ desktop.ini
 node_modules/
 __pycache__/
 *.log
+
+# MATLAB / Simulink
+*.asv
+*.m~
+*.slxc
+*.mex*
+slprj/
+*.autosave
